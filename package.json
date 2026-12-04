@@ -1,0 +1,54 @@
+{
+  "name": "fiche-cycle",
+  "productName": "Fiche Cycle",
+  "version": "1.0.0",
+  "description": "Fiche de cycle de filtration JF1/JF2",
+  "author": "joo579",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --publish never",
+    "release": "electron-builder --win --publish always"
+  },
+  "dependencies": {
+    "electron-updater": "6.3.9"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "be.fichecycle.app",
+    "productName": "Fiche Cycle",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**",
+      "build/icon.png"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Fiche Cycle",
+      "artifactName": "Fiche-Cycle-Setup-${version}.${ext}"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "joo579",
+        "repo": "fiche-cycle",
+        "releaseType": "release"
+      }
+    ]
+  }
+}
