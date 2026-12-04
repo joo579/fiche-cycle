@@ -11,7 +11,7 @@ const send = (msg) => { if (win && !win.isDestroyed()) win.webContents.send('upd
 function createWindow() {
   win = new BrowserWindow({
     width: 1440, height: 900, minWidth: 1000, minHeight: 640,
-    backgroundColor: '#F2F2F4', title: 'Fiche Cycle — Filtration',
+    frame: false, backgroundColor: '#17130F', title: 'Fiche Cycle — Filtration',
     icon: path.join(__dirname, 'build', 'icon.png'), show: false,
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: true }
   });
