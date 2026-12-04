@@ -1,7 +1,7 @@
 {
   "name": "fiche-cycle",
   "productName": "Fiche Cycle",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fiche de cycle de filtration JF1/JF2",
   "author": "joo579",
   "main": "main.js",
